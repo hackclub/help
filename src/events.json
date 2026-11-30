@@ -1,12 +1,5 @@
 [
     {
-        "slug": "asic",
-        "name": "ASIC",
-        "channel": "#asic",
-        "link": "https://hackclub.slack.com/channels/asic",
-        "url": "https://asic.hackclub.com/"
-    },
-    {
         "slug": "bakebuild",
         "name": "BakeBuild",
         "channel": "#bakebuild",
@@ -140,20 +133,6 @@
         "url": "https://fusering.hackclub.com"
     },
     {
-        "slug": "goship",
-        "name": "Goship",
-        "channel": "#go-ship",
-        "link": "https://hackclub.slack.com/channels/go-ship",
-        "url": "https://goship.hackclub.com/"
-    },
-    {
-        "slug": "grandma",
-        "name": "Grandma",
-        "channel": "#grandma",
-        "link": "https://hackclub.slack.com/channels/grandma",
-        "url": "https://grandma.hackclub.com"
-    },
-    {
         "slug": "hackcraft-mod-edition",
         "name": "Hackcraft Mod Edition",
         "channel": "#mc-modding",
@@ -166,13 +145,6 @@
         "channel": "#hacklet",
         "link": "https://hackclub.slack.com/channels/hacklet",
         "url": "https://hacklet.hackclub.com"
-    },
-    {
-        "slug": "hackrail",
-        "name": "Hackrail",
-        "channel": "#hackrail",
-        "link": "https://hackclub.slack.com/channels/hackrail",
-        "url": "https://rail.hackclub.com"
     },
     {
         "slug": "haggle",
