@@ -28,13 +28,6 @@
         "url": "https://clubs.hackclub.com/"
     },
     {
-        "slug": "contd",
-        "name": "contd",
-        "channel": "#contd",
-        "link": "https://hackclub.slack.com/channels/contd",
-        "url": "https://contd.hackclub.com"
-    },
-    {
         "slug": "coral",
         "name": "Coral",
         "channel": "#coral",
