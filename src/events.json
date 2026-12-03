@@ -154,6 +154,13 @@
         "url": "https://halflife.hackclub.com"
     },
     {
+        "slug": "harvest",
+        "name": "Harvest",
+        "channel": "#haven",
+        "link": "https://hackclub.slack.com/channels/haven",
+        "url": "https://harvest.hackclub.com"
+    },
+    {
         "slug": "jame-gam",
         "name": "jame gam",
         "channel": "#jame-gam",
