@@ -49,6 +49,13 @@
         "url": "https://crossroads.hackclub.com"
     },
     {
+        "slug": "cupid",
+        "name": "Cupid",
+        "channel": "#cupid",
+        "link": "https://hackclub.slack.com/channels/cupid",
+        "url": "https://cupid.hackclub.com"
+    },
+    {
         "slug": "dayoneof",
         "name": "Dayoneof",
         "channel": "#dayoneof",
@@ -187,6 +194,13 @@
         "channel": "#re-dream",
         "link": "https://hackclub.slack.com/channels/re-dream",
         "url": "https://re-dream.hackclub.com"
+    },
+    {
+        "slug": "relive",
+        "name": "Relive",
+        "channel": "#relive",
+        "link": "https://hackclub.slack.com/channels/relive",
+        "url": "https://relive.hackclub.com"
     },
     {
         "slug": "shredder",
