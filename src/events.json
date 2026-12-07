@@ -56,13 +56,6 @@
         "url": "https://cupid.hackclub.com"
     },
     {
-        "slug": "dayoneof",
-        "name": "Dayoneof",
-        "channel": "#dayoneof",
-        "link": "https://hackclub.slack.com/channels/dayoneof",
-        "url": "https://dayoneof.hackclub.com"
-    },
-    {
         "slug": "embassy",
         "name": "Embassy",
         "channel": "#embassy",
