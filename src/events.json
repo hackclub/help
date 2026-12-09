@@ -271,5 +271,12 @@
         "channel": "#vibes",
         "link": "https://hackclub.slack.com/channels/vibes",
         "url": "https://vibes.hackclub.com"
+    },
+    {
+        "slug": "voyage",
+        "name": "Voyage",
+        "channel": "#voyage",
+        "link": "https://hackclub.slack.com/channels/voyage",
+        "url": "https://voyage.hackclub.com"
     }
 ]
