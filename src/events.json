@@ -53,7 +53,14 @@
         "name": "Cupid",
         "channel": "#cupid",
         "link": "https://hackclub.slack.com/channels/cupid",
-        "url": "https://cupid.hackclub.com"
+        "url": "https://cupid.hackclub.com?ref=programs-page"
+    },
+    {
+        "slug": "disposition",
+        "name": "disposition",
+        "channel": "#disposition",
+        "link": "https://hackclub.slack.com/channels/disposition",
+        "url": null
     },
     {
         "slug": "embassy",
