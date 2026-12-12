@@ -14,6 +14,13 @@
         "url": "https://bashed.hackclub.com"
     },
     {
+        "slug": "battletown",
+        "name": "Battletown",
+        "channel": "#battletown",
+        "link": "https://hackclub.slack.com/channels/battletown",
+        "url": "https://battletown.hackclub.com"
+    },
+    {
         "slug": "boba-drops",
         "name": "Boba Drops",
         "channel": "#boba",
@@ -271,6 +278,13 @@
         "channel": "#twisted",
         "link": "https://hackclub.slack.com/channels/twisted",
         "url": "https://twisted.hackclub.com"
+    },
+    {
+        "slug": "uplink",
+        "name": "Uplink",
+        "channel": "#uplink",
+        "link": "https://hackclub.slack.com/channels/uplink",
+        "url": "https://uplink.hackclub.com?source=programs"
     },
     {
         "slug": "vibes",
