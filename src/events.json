@@ -230,6 +230,16 @@
         "url": "https://hacklet.hackclub.com"
     },
     {
+        "slug": "jame-gam",
+        "name": "jame gam",
+        "channel": "#jame-gam",
+        "link": "https://hackclub.slack.com/channels/jame-gam",
+        "helpChannel": "#jame-gam-help",
+        "helpLink": "https://hackclub.slack.com/channels/jame-gam-help",
+        "logo": null,
+        "url": "https://jamegam.hackclub.com"
+    },
+    {
         "slug": "mipmap",
         "name": "Mipmap",
         "channel": "#mipmap",
@@ -407,6 +417,6 @@
         "helpChannel": null,
         "helpLink": null,
         "logo": null,
-        "url": "https://voyage.hackclub.com"
+        "url": "https://voyage.hackclub.com?utm_source=hcprograms"
     }
 ]
