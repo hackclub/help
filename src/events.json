@@ -340,6 +340,16 @@
         "url": "https://swirl.hackclub.com"
     },
     {
+        "slug": "tailon",
+        "name": "Tailon",
+        "channel": "#tailon",
+        "link": "https://hackclub.slack.com/channels/tailon",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://tailon.hackclub.com/?utm_source=hackclub.com/programs"
+    },
+    {
         "slug": "taiyaki",
         "name": "Taiyaki",
         "channel": "#taiyaki",
