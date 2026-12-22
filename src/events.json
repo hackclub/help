@@ -370,6 +370,16 @@
         "url": "https://terra.hackclub.com"
     },
     {
+        "slug": "throttle",
+        "name": "Throttle",
+        "channel": "#throttle",
+        "link": "https://hackclub.slack.com/channels/throttle",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://throttle.hackclub.com"
+    },
+    {
         "slug": "torque",
         "name": "Torque",
         "channel": "#torque",
