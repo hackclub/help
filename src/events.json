@@ -1,15 +1,5 @@
 [
     {
-        "slug": "advent",
-        "name": "advent",
-        "channel": "#advent",
-        "link": "https://hackclub.slack.com/channels/advent",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://advent.hackclub.com"
-    },
-    {
         "slug": "bakebuild",
         "name": "BakeBuild",
         "channel": "#bakebuild",
