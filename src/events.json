@@ -370,16 +370,6 @@
         "url": "https://throttle.hackclub.com"
     },
     {
-        "slug": "torque",
-        "name": "Torque",
-        "channel": "#torque",
-        "link": "https://hackclub.slack.com/channels/torque",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://torque.hackclub.com"
-    },
-    {
         "slug": "tty",
         "name": "TTY",
         "channel": "#tty",
