@@ -20,16 +20,6 @@
         "url": "https://bashed.hackclub.com"
     },
     {
-        "slug": "battletown",
-        "name": "Battletown",
-        "channel": "#battletown",
-        "link": "https://hackclub.slack.com/channels/battletown",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://battletown.hackclub.com"
-    },
-    {
         "slug": "boba-drops",
         "name": "Boba Drops",
         "channel": "#boba",
@@ -130,16 +120,6 @@
         "url": "https://explorables.hackclub.com/?ref=programs"
     },
     {
-        "slug": "fabricate",
-        "name": "Fabricate",
-        "channel": "#fabricate",
-        "link": "https://hackclub.slack.com/channels/fabricate",
-        "helpChannel": "#fabricate-help",
-        "helpLink": "https://hackclub.slack.com/channels/fabricate-help",
-        "logo": null,
-        "url": "https://fabricate.hackclub.com/?utm_source=programs_page"
-    },
-    {
         "slug": "fellows",
         "name": "Fellows",
         "channel": "#fellows-fund",
@@ -200,16 +180,6 @@
         "url": "https://fusering.hackclub.com"
     },
     {
-        "slug": "hackcraft-mod-edition",
-        "name": "Hackcraft Mod Edition",
-        "channel": "#mc-modding",
-        "link": "https://hackclub.slack.com/channels/mc-modding",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://hackcraft.hackclub.com"
-    },
-    {
         "slug": "hacklet",
         "name": "Hacklet",
         "channel": "#hacklet",
@@ -228,6 +198,16 @@
         "helpLink": "https://hackclub.slack.com/channels/jame-gam-help",
         "logo": null,
         "url": "https://jamegam.hackclub.com"
+    },
+    {
+        "slug": "jus-study",
+        "name": "Jus Study",
+        "channel": "#jus-study",
+        "link": "https://hackclub.slack.com/channels/jus-study",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://jus-study.hackclub.com/"
     },
     {
         "slug": "mipmap",
@@ -268,16 +248,6 @@
         "helpLink": "https://hackclub.slack.com/channels/re-dream-help",
         "logo": null,
         "url": "https://re-dream.hackclub.com"
-    },
-    {
-        "slug": "relive",
-        "name": "Relive",
-        "channel": "#relive",
-        "link": "https://hackclub.slack.com/channels/relive",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://relive.hackclub.com"
     },
     {
         "slug": "shredder",
