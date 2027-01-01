@@ -100,16 +100,6 @@
         "url": "https://embassy.hackclub.com"
     },
     {
-        "slug": "expedition",
-        "name": "Expedition",
-        "channel": "#expedition-ireland",
-        "link": "https://hackclub.slack.com/channels/expedition-ireland",
-        "helpChannel": "#expedition-help",
-        "helpLink": "https://hackclub.slack.com/channels/expedition-help",
-        "logo": null,
-        "url": "https://expedition.hackclub.com"
-    },
-    {
         "slug": "explorables-challenge",
         "name": "Explorables Challenge",
         "channel": "#explorables",
@@ -160,16 +150,6 @@
         "url": "https://folktale.hackclub.com"
     },
     {
-        "slug": "forge",
-        "name": "Forge",
-        "channel": "#forge",
-        "link": "https://hackclub.slack.com/channels/forge",
-        "helpChannel": "#forge-help",
-        "helpLink": "https://hackclub.slack.com/channels/forge-help",
-        "logo": null,
-        "url": "https://forge.hackclub.com"
-    },
-    {
         "slug": "fusering",
         "name": "FuseRing",
         "channel": "#fusering",
@@ -208,16 +188,6 @@
         "helpLink": null,
         "logo": null,
         "url": "https://jus-study.hackclub.com/"
-    },
-    {
-        "slug": "mipmap",
-        "name": "Mipmap",
-        "channel": "#mipmap",
-        "link": "https://hackclub.slack.com/channels/mipmap",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://mipmap.hackclub.com"
     },
     {
         "slug": "molten",
@@ -388,5 +358,15 @@
         "helpLink": null,
         "logo": null,
         "url": "https://voyage.hackclub.com?utm_source=hcprograms"
+    },
+    {
+        "slug": "waypoint",
+        "name": "Waypoint",
+        "channel": "#waypoint",
+        "link": "https://hackclub.slack.com/channels/waypoint",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://waypoint.hackclub.com/"
     }
 ]
