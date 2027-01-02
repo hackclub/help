@@ -1,5 +1,15 @@
 [
     {
+        "slug": "alchemize",
+        "name": "Alchemize",
+        "channel": "#alchemize",
+        "link": "https://hackclub.slack.com/channels/alchemize",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://alchemize.hackclub.com/"
+    },
+    {
         "slug": "bakebuild",
         "name": "BakeBuild",
         "channel": "#bakebuild",
@@ -150,16 +160,6 @@
         "url": "https://folktale.hackclub.com"
     },
     {
-        "slug": "fusering",
-        "name": "FuseRing",
-        "channel": "#fusering",
-        "link": "https://hackclub.slack.com/channels/fusering",
-        "helpChannel": null,
-        "helpLink": null,
-        "logo": null,
-        "url": "https://fusering.hackclub.com"
-    },
-    {
         "slug": "hacklet",
         "name": "Hacklet",
         "channel": "#hacklet",
@@ -168,6 +168,16 @@
         "helpLink": null,
         "logo": null,
         "url": "https://hacklet.hackclub.com"
+    },
+    {
+        "slug": "hackpad",
+        "name": "Hackpad",
+        "channel": "#hackpad",
+        "link": "https://hackclub.slack.com/channels/hackpad",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://github.com/hackclub/hackpad"
     },
     {
         "slug": "jame-gam",
@@ -218,6 +228,16 @@
         "helpLink": "https://hackclub.slack.com/channels/re-dream-help",
         "logo": null,
         "url": "https://re-dream.hackclub.com"
+    },
+    {
+        "slug": "refresher",
+        "name": "Refresher",
+        "channel": "#refresher",
+        "link": "https://hackclub.slack.com/channels/refresher",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://refresher.hackclub.com"
     },
     {
         "slug": "shredder",
@@ -288,6 +308,16 @@
         "helpLink": "https://hackclub.slack.com/channels/taiyaki-help",
         "logo": null,
         "url": "https://taiyaki.hackclub.com"
+    },
+    {
+        "slug": "terminalcraft",
+        "name": "TerminalCraft",
+        "channel": "#terminal-craft",
+        "link": "https://hackclub.slack.com/channels/terminal-craft",
+        "helpChannel": null,
+        "helpLink": null,
+        "logo": null,
+        "url": "https://terminalcraft.hackclub.com"
     },
     {
         "slug": "terra",
